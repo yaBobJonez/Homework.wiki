@@ -1,9 +1,11 @@
 # Добро пожаловать!
 
+Эта вики — мини страничка помощи по материалу, изученому на Информатике в 10-А классе.
+
 ### Пройденный материал:
 
-[Линейные программы](https://github.com/yaBobJonez/Homework/wiki/Linear)
-[Условные программы](https://github.com/yaBobJonez/Homework/wiki/Conditional)
+1. [Линейные программы](https://github.com/yaBobJonez/Homework/wiki/Linear)
+2. [Условные программы](https://github.com/yaBobJonez/Homework/wiki/Conditional)
 
 ### В прогрессе:
 
@@ -11,4 +13,4 @@
 
 ### Дополнительно
 
-[Git — полезные команды](https://github.com/yaBobJonez/Homework/wiki/Git)
+[Git команды](https://github.com/yaBobJonez/Homework/wiki/Git)
