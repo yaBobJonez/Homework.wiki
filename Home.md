@@ -9,7 +9,8 @@
 
 ### В прогрессе:
 
-[Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
+- [Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
+- [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
 
 ### Дополнительно
 
