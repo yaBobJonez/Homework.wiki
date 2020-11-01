@@ -11,6 +11,7 @@
 
 - [Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
 - [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
+- [Массивы](https://github.com/yaBobJonez/Homework/wiki/Arrays)
 
 ### Дополнительно
 
