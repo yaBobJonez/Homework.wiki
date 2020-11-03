@@ -6,10 +6,10 @@
 
 1. [Линейные программы](https://github.com/yaBobJonez/Homework/wiki/Linear)
 2. [Условные программы](https://github.com/yaBobJonez/Homework/wiki/Conditional)
+3. [Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
 
 ### В прогрессе:
 
-- [Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
 - [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
 - [Массивы](https://github.com/yaBobJonez/Homework/wiki/Arrays)
 
