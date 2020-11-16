@@ -7,11 +7,12 @@
 1. [Линейные программы](https://github.com/yaBobJonez/Homework/wiki/Linear)
 2. [Условные программы](https://github.com/yaBobJonez/Homework/wiki/Conditional)
 3. [Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
+4. [Массивы](https://github.com/yaBobJonez/Homework/wiki/Arrays)
 
 ### В прогрессе:
 
 - [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
-- [Массивы](https://github.com/yaBobJonez/Homework/wiki/Arrays)
+- [Классы / ООП](https://github.com/yaBobJonez/Homework/wiki/Classes)
 
 ### Дополнительно
 
