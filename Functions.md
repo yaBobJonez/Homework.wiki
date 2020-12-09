@@ -47,12 +47,27 @@ this.method();
 
 #### Область видимости
 
-(Пока что мы учили только `public`)
+- `public`
+- `protected`
+- `private`
+- Нету (default)
+
+[Таблица сравнения](https://github.com/yaBobJonez/Homework/wiki/Classes/)
 
 #### Тип
 
-- Нету
-- `static`
+`static`
+
+#### Классовые
+
+- `final`
+- `abstract`
+
+### Технические
+
+- `transient`
+- `volatile`
+- `synchronized`
 
 #### Возвращаемое значение
 
