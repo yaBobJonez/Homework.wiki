@@ -8,11 +8,13 @@
 2. [Условные программы](https://github.com/yaBobJonez/Homework/wiki/Conditional)
 3. [Циклы](https://github.com/yaBobJonez/Homework/wiki/Loops)
 4. [Массивы](https://github.com/yaBobJonez/Homework/wiki/Arrays)
+5. [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
+6. [Классы / ООП](https://github.com/yaBobJonez/Homework/wiki/Classes)
 
 ### В прогрессе:
 
-- [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
-- [Классы / ООП](https://github.com/yaBobJonez/Homework/wiki/Classes)
+- [Исключения](https://github.com/yaBobJonez/Homework/wiki/Exceptions)
+- [Хранение и обработка данных](https://github.com/yaBobJonez/Homework/wiki/DataStoring)
 
 ### Дополнительно
 
