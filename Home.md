@@ -10,11 +10,11 @@
 4. [Массивы](https://github.com/yaBobJonez/Homework/wiki/Arrays)
 5. [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
 6. [Классы / ООП](https://github.com/yaBobJonez/Homework/wiki/Classes)
+7. [Исключения](https://github.com/yaBobJonez/Homework/wiki/Exceptions)
 
 ### В прогрессе:
 
-- [Исключения](https://github.com/yaBobJonez/Homework/wiki/Exceptions)
-- [Хранение и обработка данных](https://github.com/yaBobJonez/Homework/wiki/DataStoring)
+[Хранение и обработка данных](https://github.com/yaBobJonez/Homework/wiki/DataStoring)
 
 ### Дополнительно
 
