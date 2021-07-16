@@ -11,10 +11,12 @@
 5. [Функции](https://github.com/yaBobJonez/Homework/wiki/Functions)
 6. [Классы / ООП](https://github.com/yaBobJonez/Homework/wiki/Classes)
 7. [Исключения](https://github.com/yaBobJonez/Homework/wiki/Exceptions)
+8. [Работа с Файлами и Папками](https://github.com/yaBobJonez/Homework/wiki/DataStoring)
 
 ### В прогрессе:
 
-[Хранение и обработка данных](https://github.com/yaBobJonez/Homework/wiki/DataStoring)
+- [JavaFX](https://github.com/yaBobJonez/Homework/wiki/JavaFXBasics)
+- [Доп. Swing](https://github.com/yaBobJonez/Homework/wiki/SwingBasics)
 
 ### Дополнительно
 
