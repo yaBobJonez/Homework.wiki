@@ -34,3 +34,42 @@ while((line = reader.readLine()) != null){ //"Пока есть дальше с�
 ```java
 reader.close();
 ```
+
+### Запись в файлы
+
+Запись можно делать аналогично 2 классами, `FileWriter` и `PrintWriter`:
+
+```java
+FileWriter fw = new FileWriter(f1, false); //false — перезаписать файл, true — дописать
+PrintWriter writer = new PrintWriter(f1);
+```
+Работа с `PrintWriter` практически такая же, как и со стандартным `System.out` для вывода, только "сливать" текст в файл нужно вручную с помощью `flush()`:
+
+```java
+writer.println("Текст.");
+writer.flush();
+```
+И наконец, необходимо закрыть:
+
+```java
+writer.close();
+fw.close();
+```
+
+### Основные методы класса `File`
+
+| Метод | Возврат | Что делает |
+|-------|---------|------------|
+| `exists()` | boolean | Проверить, существует ли файл |
+| `createNewFile()` | void | Создать/пересоздать файл |
+| `mkdir()` | void | Создать папку |
+| `length()` | int | Получить длину файла |
+| `renameTo(File)` | void | Переместить/переименовать файл |
+| `delete()` | void | Удалить файл |
+| `isDirectory()` | boolean | Проверить, или это папка |
+| `getName()` | String | Получить имя файла |
+| `getPath()` | String | Получить путь к файлу (относительный) |
+| `toAbsoluteFile()` | File | Перевести файл в файл с абсолютным путём |
+| `listFiles()` | File[] | Получить массив файлов (и папок) в директории |
+
+Другие методы можно найти в оффициальном API Java.
