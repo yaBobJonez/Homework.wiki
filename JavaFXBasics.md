@@ -38,9 +38,64 @@ public class Main extends Application{
 
 Создавать интерфейс можно двумя способами: через FXML, или кодом. В школьной программе рассматривался первый способ, который подразумевает собой создание GUI в визуальном редакторе, а затем подключая его. Так как JavaFX имеет очень много возможностей, я не могу делать так много объяснений, поэтому далее находятся просто примеры возможностей JavaFX, используя второй способ, вручную, чистым кодом.
 
-### Основные контролы
+### Контролы
 
 ![Некоторые контролы](https://i.imgur.com/3MtMndX.png)
 ![Те же контроллы](https://i.imgur.com/NPtN3MJ.png)
 
-Код можно изучить [здесь.](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/ControlsTest.java)
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/ControlsTest.java)
+- Модули: `javafx.controls`
+
+### Фигуры
+
+![Стандартные и самодельные фигуры](https://i.imgur.com/ItAQ71q.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/GeometryTest.java)
+- Модули: `javafx.controls`
+
+### Фигуры 3D
+
+![3D графика в JFX](https://i.imgur.com/HJSy8l7.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/Geom3DTest.java)
+- Модули: `javafx.controls`
+
+### "Разметка" программы, или контейнеры
+
+![Табличная разметка](https://i.imgur.com/WgCx7ej.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/LayoutTextTest.java)
+- Модули: `javafx.controls`
+
+### Графики, диаграммы, или визуализация данных
+
+![Различные схемы, с эффектами](https://i.imgur.com/oi7jOaC.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/ChartsEffectsTest.java)
+- Модули: `javafx.controls`
+
+### Анимации
+
+![Некоторые анимации](https://i.imgur.com/UaDAcZw.png)
+![Вращение, изменение цвета, и движение](https://i.imgur.com/WuPkXu8.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/AnimationsTest.java)
+- Модули: `javafx.controls`
+
+### `Scene`, обработка изображений
+
+![Фото лапы кота :3, его фрагменты](https://i.imgur.com/cTldOCa.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/SceneTest.java)
+- Модули: `javafx.controls`
+
+### `Stage`, диалоги, 
+
+### События JFX
+
+![Перемещение круга мышкой, нажатие ПКМ для изменения цвета, создание квадратиков нажатием на клавиатуре](https://i.imgur.com/2vQHtJ5.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/EventsTest.java)
+- Модули: `javafx.controls`
+
+### 
