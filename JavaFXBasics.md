@@ -12,3 +12,35 @@ JavaFX это набор инструментов (точнее, библиот�
 - `javafx.web` -> Встраивание примитивного браузера (на основе WebKit)
 - `javafx.swing` -> Для интеграции JavaFX со Swing'ом
 
+### Начало создания GUI
+
+![Понятия Stage, Scene, и Node](https://hsto.org/webt/4g/e1/uo/4ge1uolcdkwkxcsdont6cnytgto.png)
+
+Для начала, создавая новый файл `.java`, нужно расширить/наследовать класс javafx.application.`Application`. В методе `main(String[] args)` достаточно вызвать один метод `launch(String[] args)`, который подготовит и запустит программу автоматически с базовыми настройками. Сам дизайн и функционал нужно задавать в методе `public void start(Stage stage)`_*_, перезаписав его. Как видно на фото, `Stage` это окно программы, а `Scene` это его содержимое. Это "содержимое" должно иметь в себе основной "контейнер", например `Pane`. Также, можно поставить заголовок окна, и после всего этого открыть само окно:
+
+```java
+public class Main extends Application{
+    @Override
+    public void start(Stage stage){
+        Pane pane = new Pane();
+        Scene scene = new Scene(pane, 640, 480); //640x480 это размер окна, в данном случае VGA.
+        stage.setTitle("Заголовок здесь");
+        stage.setScene(scene);
+        stage.show();
+    }
+    public static void main(String[] args) {
+        launch();
+    }
+}
+```
+
+*существуют и другие методы, `init()` и `stop()`, но они используются редко, поэтому здесь не рассматриваются.
+
+Создавать интерфейс можно двумя способами: через FXML, или кодом. В школьной программе рассматривался первый способ, который подразумевает собой создание GUI в визуальном редакторе, а затем подключая его. Так как JavaFX имеет очень много возможностей, я не могу делать так много объяснений, поэтому далее находятся просто примеры возможностей JavaFX, используя второй способ, вручную, чистым кодом.
+
+### Основные контролы
+
+![Некоторые контролы](https://i.imgur.com/3MtMndX.png)
+![Те же контроллы](https://i.imgur.com/NPtN3MJ.png)
+
+Код можно изучить [здесь.](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/ControlsTest.java)
