@@ -82,14 +82,22 @@ public class Main extends Application{
 - [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/AnimationsTest.java)
 - Модули: `javafx.controls`
 
-### `Scene`, обработка изображений
+### `Scene`: обработка изображений, курсор, диалоги
 
 ![Фото лапы кота :3, его фрагменты](https://i.imgur.com/cTldOCa.png)
+![Диалог-"алерт"](https://i.imgur.com/C9WW8jZ.png)
 
 - [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/SceneTest.java)
 - Модули: `javafx.controls`
 
-### `Stage`, диалоги, 
+### `Stage`: работа с окнами, монитором, выбор файлов
+
+![Прозрачность окна, стиль](https://i.imgur.com/eMddt5F.png)
+![Окно-утилита](https://i.imgur.com/oPRYKRV.png)
+![Диалог выбора файла](https://i.imgur.com/siMrw0F.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/StagesTest.java)
+- Модули: `javafx.controls`
 
 ### События JFX
 
@@ -98,4 +106,25 @@ public class Main extends Application{
 - [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/EventsTest.java)
 - Модули: `javafx.controls`
 
-### 
+### Аудио и видео
+
+![Видео со звуком](https://i.imgur.com/e5Xg2zy.png)
+![Это же видео, далее](https://i.imgur.com/9yan166.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/MediaTest.java)
+- Модули: `javafx.controls`, `javafx.media`
+
+### Холст (`Canvas`) и буфер обмена
+
+![Простая программа для рисования](https://i.imgur.com/f9K1scu.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/CanvasClipboardTest.java)
+- Модули: `javafx.controls`
+
+### Браузер (встраиваемый WebKit компонент)
+
+![Google открыт в браузере](https://i.imgur.com/DkK5DSK.png)
+![Загрузка WarriorS Wiki](https://i.imgur.com/MmDk2co.png)
+
+- [Код для исследования](https://github.com/yaBobJonez/Homework/blob/master/JFXTest/src/Test/WebTest.java)
+- Модули: `javafx.controls`, `javafx.web`
